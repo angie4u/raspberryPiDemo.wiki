@@ -26,3 +26,5 @@ Apr 26 18:30:49 raspberrypi aziot-edged[11281]: 2022-04-26T09:30:49Z [WARN] - Er
 Apr 26 18:30:49 raspberrypi aziot-edged[11281]: 2022-04-26T09:30:49Z [WARN] - A module runtime error occurred.
 Apr 26 18:30:49 raspberrypi aziot-edged[11281]: 2022-04-26T09:30:49Z [WARN] -         caused by: Could not start module edgeAgent
 Apr 26 18:30:49 raspberrypi aziot-edged[11281]: 2022-04-26T09:30:49Z [WARN] -         caused by: OCI runtime create failed: container with id exists: e524b4456d4d1ee7319b8f348b2b8da67c2f8e431579285c3a1187f4dd367618: unknown
+
+https://github.com/Azure/iotedge/issues/4861
