@@ -1,14 +1,14 @@
 # Running IoT Edge on Raspberry Pi
-1. Create Azure IoT Resources (IoT Hub)
-2. Register my device to IoT Hub as an Edge and get Connection String
-3. Install IoT Edge
-3-1. Get Microsoft package for debian and register key on trusted list
-3-2. Install Moby engine (Container Engine)
-3-3. Set logging driver as a default logging driver
-3-4. Install aziot-edge
-4. Device provisioning using cloud ID
-4-1. Set config mp using conn string
-4-2. check status
+## 1. Create Azure IoT Resources (IoT Hub)
+## 2. Register my device to IoT Hub as an Edge and get Connection String
+## 3. Install IoT Edge
+### 3-1. Get Microsoft package for debian and register key on trusted list
+### 3-2. Install Moby engine (Container Engine)
+### 3-3. Set logging driver as a default logging driver
+### 3-4. Install aziot-edge
+## 4. Device provisioning using cloud ID
+### 4-1. Set config mp using conn string
+### 4-2. check status
 
 
 cgroup unkown error -> I create some folder for this
