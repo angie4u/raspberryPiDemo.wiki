@@ -31,7 +31,7 @@ auto_reprovisioning_mode = "OnErrorOnly"
 
 [provisioning]
 source = "manual"
-connection_string = "HostName=eunk-pnp-hub.azure-devices.net;DeviceId=eunkdevice;SharedAccessKey=3KFfYf1NRqv8lSI+6F2ZHDoJNt9rbB61z2x3p/e9/BU="
+connection_string = ""
 
 [aziot_keys]
 
