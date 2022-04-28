@@ -6,7 +6,8 @@ Apr 27 18:15:50 raspberrypi aziot-keyd[5696]: 2022-04-27T09:15:49Z [ERR!] - !!! 
 
 maybe I need to check how key things works
 ```
-GNU nano 5.4                                                                                                /etc/aziot/config.toml                                                                                                          auto_reprovisioning_mode = "OnErrorOnly"
+GNU nano 5.4                                                                                                /etc/aziot/config.toml
+auto_reprovisioning_mode = "OnErrorOnly"
 
 [provisioning]
 source = "manual"
